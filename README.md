@@ -16,7 +16,10 @@ TMDB 5000 Movie Dataset from Kaggle. Download `tmdb_5000_movies.csv` and place i
 | Baseline (average) | 0.700 | 0.00 |
 | Linear Regression | 0.701 | -0.001 |
 | Random Forest (final) | 0.555 | 0.353 |
-
+## Charts
+![Rating distribution](images/rating_distribution.png)
+![Feature importance](images/feature_importance.png)
+![Predicted vs actual](images/predicted_vs_actual.png)
 ## Run it
 ```
 pip install -r requirements.txt
