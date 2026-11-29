@@ -1,0 +1,26 @@
+# Movie Rating Predictor
+
+Predicts a movie's rating (0-10) from its runtime, release year, budget and genres.
+
+## Dataset
+TMDB 5000 Movie Dataset from Kaggle. Download `tmdb_5000_movies.csv` and place it in a `data/` folder.
+
+## What I did
+- Cleaned the data: removed movies with fewer than 10 votes and replaced zero budgets and runtimes
+- Built features: release year, one-hot encoded genres, language and text length
+- Compared Linear Regression with Random Forest
+
+## Results
+| Model | MAE | R2 |
+|---|---|---|
+| Baseline (average) | 0.700 | 0.00 |
+| Linear Regression | 0.701 | -0.001 |
+| Random Forest (final) | 0.555 | 0.353 |
+
+## Run it
+```
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+Built by Vidushi Sehrawat
